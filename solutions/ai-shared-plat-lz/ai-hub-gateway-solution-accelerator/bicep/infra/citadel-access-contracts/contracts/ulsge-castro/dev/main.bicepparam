@@ -44,9 +44,9 @@ param useTargetFoundry = true
 
 param foundry = {
   subscriptionId: '4b43f3e7-891b-4993-a2a2-ef99978c1bc9'
-  resourceGroupName: 'RG-DEV-Application-LZ'
-  accountName: 'foundry-agentsscgf'
-  projectName: 'ulsge-castro'
+  resourceGroupName: 'RG-Application-LZ-DEV'
+  accountName: 'foundry-agentskhij'
+  projectName: 'ulsge-castrokhij'
 }
 
 param foundryConfig = {
