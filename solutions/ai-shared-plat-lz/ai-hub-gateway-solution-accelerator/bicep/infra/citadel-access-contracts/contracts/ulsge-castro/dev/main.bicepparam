@@ -21,7 +21,7 @@ param useTargetAzureKeyVault = false
 param useCase = {
   businessUnit: 'ULSGE'
   useCaseName: 'ulsge-castro'
-  environment: 'prod'
+  environment: 'dev'
 }
 
 param apiNameMapping = {
